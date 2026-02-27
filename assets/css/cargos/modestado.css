@@ -1,0 +1,70 @@
+.recuadrogris_cambiar_estado_exp{
+
+    background-color:#efefef;
+
+    border: solid 1px #8f8f8f;
+
+    padding:5px 5px 5px 5px;
+
+    border-radius: 8px;
+
+}
+.estetextoazul {
+
+    color: #0387d1;
+    font-size: 18px;
+    text-decoration: none;
+
+}
+.botonazul {
+    height: 34px;
+    font-weight: bold;
+    background: url(../../images/button.gif) repeat-x 0 0;
+    border: none;
+    color: #FFFFFF;
+    text-shadow: 1px 1px #45add8;
+    vertical-align: middle;
+    border-radius: 10px;
+}
+
+.new_btn_principal{
+
+    background-color: #2051a1;
+
+    font-size: 13px;
+
+    font-weight:bold;
+
+    padding: 7px 10px;
+
+    height: 35px;
+
+    text-decoration: none;
+
+    border-top: #FFFFFF 2px solid;
+
+    border-left: #FFFFFF 2px solid;
+
+    border-right: #FFFFFF 2px solid;
+
+    border-bottom: #FFFFFF 2px solid;
+
+    color:#FFFFFF;
+
+    text-shadow:1px 1px #6F6F6F;
+
+    vertical-align:middle;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    -webkit-border-radius: 10px;
+
+    -moz-border-radius: 10px;
+
+    -ms-border-radius: 10px;
+
+    -o-border-radius: 10px;
+
+}

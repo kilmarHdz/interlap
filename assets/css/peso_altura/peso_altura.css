@@ -1,0 +1,49 @@
+.recuadrogris_peso_altura{
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+}
+
+.titulo_pa{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #a4bc44;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.texto_pa{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: black;
+    font-weight: bold;
+}
+
+.texto2_pa{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: black;
+}
+
+.esta_tabla_pa{
+    border: solid 1px #0387d1;
+    width: 680px;
+    height: 40px;
+}
+
+.este_th_pa{
+    color: #ffffff;
+    font-size:13px;
+    background-color:#0176b5;
+}
+
+.este_td_pa{
+    background-color:#dcffff;
+    font-size:13px;
+}
+
+.este_td2_pa{
+    background-color:#95d8fb;
+    font-weight: bold;
+    font-size:13px;
+}

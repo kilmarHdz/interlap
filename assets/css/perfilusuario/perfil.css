@@ -1,0 +1,105 @@
+.profile{
+    border: 2px solid black;
+    background-color: #2051a1;
+    border-radius: 10px;
+    padding: 20px;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+
+.div_profile-image{
+    position: absolute;
+    top: 215px;
+    left: auto;
+}
+
+.profile-image{
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    border: 3px solid black;
+}
+
+.profile-name{
+    background-color: #e4f3fb;
+    border-radius: 10px;
+    padding: 20px;
+    position: absolute;
+    top: 350px;
+    left: auto;
+    width: 250px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.label-name{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.label-content{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.table {
+    border: 2px solid black;
+    background-color: #e4f3fb;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-collapse: collapse;
+    width: 450px;
+    height:340px;
+    position: absolute;
+    top: 400px;
+    left: auto;
+}
+
+.row {
+    display: flex;
+}
+
+.cell {
+    flex: 1;
+    padding: 5px;
+    height: 35px;
+}
+
+.div-button-mod{
+    position: absolute;
+    top: 750px;
+    left: auto;
+}
+
+.button-mod{
+    background-color: #2051a1;
+    font-size: 13px;
+    font-weight:bold;
+    padding: 7px 10px;
+    height: 20px;
+    text-decoration: none;
+    border-top: #FFFFFF 2px solid;
+    border-bottom: #FFFFFF 2px solid;
+    color:#FFFFFF;
+    text-shadow:1px 1px #6F6F6F;
+    vertical-align:middle;
+    border-radius: 10px;
+}

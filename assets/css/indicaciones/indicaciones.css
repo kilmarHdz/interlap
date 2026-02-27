@@ -1,0 +1,62 @@
+.medidas_generales{
+    width: 665px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    border: solid 1px #0387d1;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+.td_indicaciones1{
+    width: 300px;
+    background-color:#95d8fb;
+    font-weight: bold;
+    border: 1px solid #0387d1;
+}
+
+.td_indicaciones2{
+    width: 110px;
+    background-color:#95d8fb;
+    font-weight: bold;
+    border: 1px solid #0387d1;
+}
+
+.td_indicaciones3{
+    width: 40px;
+    background-color:#95d8fb;
+    font-weight: bold;
+    border: 1px solid #0387d1;
+}
+
+.td_content{
+    background-color:#dcffff;
+    border: 1px solid #0387d1;
+    padding: 5px;
+}
+
+.recuadrogris_auto {
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+    width:670px;
+}
+
+.tituloazul_asignacion_auto{
+    color:#0387d1;
+    font-size:16px;
+    text-decoration:none;
+}
+
+.asignacion_auto{
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+}
+
+.marcar_todas{
+    position: relative;
+    top: -25px;
+    left: 590px;
+}

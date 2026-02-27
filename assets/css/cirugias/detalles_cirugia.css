@@ -1,0 +1,155 @@
+.body_ver_detcirugia{
+    font-family:Arial, Helvetica, sans-serif;
+    padding:0;
+    font-size:12px;
+    margin:0 auto;
+    color: #0e4354;
+}
+
+.tituloverde_detcirugia{
+    color:#a4bf40; font-size:18px;
+}
+
+.tituloazul_detcirugia{
+    color:#0387d1; font-size:22px; text-decoration:none;
+}
+
+.tituloazul_detcirugia a img{
+    color:#0387d1; font-size:22px; text-decoration:none; border:none;
+}
+
+.textoazul_detcirugia{
+    color:#0387d1;
+}
+
+.textoverdepeq_detcirugia{
+    color:#a4bf40; font-size:14px;
+}
+
+
+.a_detcirugia{
+    color:#256c89;
+}
+
+.recuadrogris_detcirugia {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+}
+
+.recuadrogris2_detcirugia {
+    background-color:#c5e2f6;
+    border: solid 1px #00aae4;
+    padding:10px 10px 10px 10px;
+    width:660px;
+}
+
+.tabla1_detcirugia{
+    width: 600px;   
+}
+
+.esta_tabla_detcirugia{
+    border: solid 1px #0387d1;
+    width: 660px;
+}
+
+.este_th_detcirugia{
+    color: #ffffff;
+    font-size:14px;
+    background-color:#0176b5;
+}
+
+.este_td_detcirugia{
+    background-color:#95d8fb;
+}
+
+.este_td2_detcirugia{
+    background-color:#95d8fb;
+    font-weight: bold;
+}
+
+.suggestionsBox {
+    position: relative;
+    left: 0px;
+    margin: 10px 0px 0px 0px;
+    width: 250px;
+    background-color: #212427;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border: 2px solid #000;	
+    color: #fff;
+}
+
+.suggestionList {
+    margin: 0px;
+    padding: 0px;
+}
+    
+.suggestionList li {
+    
+    margin: 0px 0px 3px 0px;
+    padding: 3px;
+    cursor: pointer;
+}
+    
+.suggestionList li:hover {
+    background-color: #659CD8;
+}
+
+.mensajeerrorr{
+    width:325px;
+    clear:both;
+    background:url(../images/error.png) no-repeat left #fce9e9;
+    border:1px #eac7c7 solid;
+    padding:20px 20px 15px 60px;
+}
+
+.suggestionsBoxx {
+	position: relative;
+	left: 10px;
+	margin: 10px 0px 0px 0px;
+	width: 300px;
+	background-color: #212427;
+	-moz-border-radius: 7px;
+	-webkit-border-radius: 7px;
+	border: 2px solid #000;	
+	color: #fff;
+}
+	
+.suggestionListt {
+	margin: 0px;
+	padding: 0px;
+}
+	
+.suggestionListt li {
+		
+	margin: 0px 0px 3px 0px;
+	padding: 3px;
+	cursor: pointer;
+}
+	
+.suggestionListt li:hover {
+	background-color: #659CD8;
+}
+
+.esta_tabla_detalles_cir{
+    border: solid 1px #0387d1;
+    width: 600px;
+    
+}
+
+.este_th_detalles_cir{
+    color: #ffffff;
+    font-size:14px;
+    background-color:#0176b5;
+}
+
+.este_td_detalles_cir{
+    background-color:#95d8fb;
+}
+
+.este_td2_detalles_cir{
+    background-color:#95d8fb;
+	font-weight: bold;
+}

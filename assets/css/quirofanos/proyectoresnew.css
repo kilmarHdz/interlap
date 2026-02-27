@@ -1,0 +1,135 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.contenedor {
+  padding: 10px;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: block;
+}
+
+.contenidoarriba {
+  background-color: #2d54bb;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.textquirofano {
+  padding: 10px;
+  background-color: #f4f4f4;
+  color: #2d54bb;
+  font-weight: bold;
+  font-size: 25px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+/* tipos de paquetes */
+.verde {
+  background-color: #2dc75b;
+  padding: 20px;
+}
+.azul {
+  background-color: #4da2ff;
+  padding: 20px;
+}
+.anaranjado {
+  background-color: #c77f2d;
+  padding: 20px;
+}
+/*  */
+#hora {
+  color: white !important;
+}
+.contenidoarriba .logo img {
+  width: 250px;
+  max-width: 100%;
+  display: block;
+}
+
+#hora {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-size: 24px;
+}
+@media (max-width: 1024px) {
+  .logo {
+    display: none;
+  }
+}
+@media (max-width: 1024px) {
+  .flex {
+    display: flex;
+    flex-direction: column;
+  }
+  .textquirofano {
+    font-size: 15px;
+    padding: 5px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+  .verde,
+  .azul,
+  .anaranjado,
+  .negro {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  .flexx {
+    width: 100%;
+  }
+  .pais,
+  .imagen {
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    /* background-color: red; */
+  }
+  .flexbeetwen {
+    flex-direction: column;
+  }
+  .block {
+    width: 100% !important;
+  }
+  .block2 {
+    width: 100% !important;
+    /* background-color: red; */
+  }
+  .tabla-conteo,
+  .observaciones {
+    width: 100%;
+  }
+}

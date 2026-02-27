@@ -1,0 +1,161 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor {
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin: 0px auto;
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-size: 24px;
+}
+
+.form-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.text {
+  font-weight: lighter;
+  color: black;
+}
+
+.divspar {
+  display: flex;
+  gap: 10px;
+}
+
+.primero {
+  width: 100%;
+}
+
+.divabajo {
+  margin-top: 25px;
+}
+
+.crud {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 14px;
+}
+
+.crud th,
+.crud td {
+  padding: 8px 5px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+.contenedor2 {
+  width: 100%;
+  overflow-x: auto;
+}
+.flex {
+  display: flex;
+  gap: 5px;
+}
+
+.recuadro {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  width: 96.5%;
+  margin-bottom: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.recuadro:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.contenidoabajo {
+  display: flex;
+  margin: 0px;
+  gap: 10px;
+}
+.form-title2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1a365d;
+  font-size: 26px;
+  font-weight: 600;
+  width: 50%;
+  margin: 0px auto;
+}
+.small {
+  font-size: 20px;
+}
+
+.crud2 {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  min-width: 600px;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 14px;
+  background: white;
+}
+
+.crud2 th {
+  background-color: #0176b5;
+  color: white;
+  padding: 12px 8px;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+  font-weight: bold;
+}
+
+.crud2 td {
+  padding: 10px 8px;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+  background-color: white;
+}
+.paciente{
+  display: flex;
+  gap: 10px;
+  /* background-color: #0176b5; */
+  width: 100%;
+  max-width: 500px;
+  justify-content: space-between;
+  margin: 0px auto;
+}
+.uno{
+  width: 100%;
+  max-width: 500px;
+}
+.scroll{
+  width: 100%;
+  overflow-x: auto;
+}
+@media (max-width: 800px) {
+  .contenidoabajo {
+    display: flex;
+    flex-direction: column;
+  }
+  .flexres {
+    display: flex;
+    flex-direction: column;
+  }
+  .recuadro{
+    width: auto;
+  }
+}

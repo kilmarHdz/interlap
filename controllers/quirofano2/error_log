@@ -1,0 +1,112 @@
+[20-Feb-2026 03:57:25 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:57:40 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:57:55 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:58:09 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:58:25 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:58:39 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:58:55 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:59:10 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:59:24 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:59:40 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 03:59:54 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[20-Feb-2026 04:00:10 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'bariatr5_interlap'@'localhost'. Account is locked. in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:03 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:03 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:10 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:24 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/quirofano2/refreshonline2.php(6): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20

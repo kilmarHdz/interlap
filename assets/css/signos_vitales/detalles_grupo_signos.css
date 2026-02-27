@@ -1,0 +1,41 @@
+.recuadrogris {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:10px 10px 10px 10px;
+    width:670px;
+}
+
+.estatabla {
+    border: solid 1px #0387d1;
+    padding:5px 5px 5px 5px;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    color: #229df1;
+    background-color:#229df1;
+}
+
+.hrdos{
+    border: 0;
+    height: 1px;
+    color: #990000;
+    background-color:#990000;
+}
+
+.no-move .highslide-header .highslide-move {
+    display: none;
+}
+
+.recuadrogriss {
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+    width:670px;
+}
+
+.textoazul2 {
+    color: #000000;
+}

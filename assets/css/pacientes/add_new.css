@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  padding: 20px;
+  display: block;
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-size: 24px;
+}
+.contenedor2 {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  justify-content: center;
+}
+
+.form-principal {
+  width: 50%;
+}
+
+.primeropar {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.primeropar2 {
+  width: 100%;
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+.form-input2,
+.form-select2 {
+  width: 30%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+.form-input3,
+.form-select3 {
+  width: 70%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+.buttons {
+  width: 100%;
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.submit-button {
+  flex: 1;
+  padding: 12px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+  background-color: #2563eb;
+}
+.submit-button2 {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    font-size: 16px;
+}
+/* Estilos mejorados para últimos pacientes */
+.ultimospacientes {
+  width: 30%;
+  background-color: #f8fafc;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.ultimospacientes b {
+  display: block;
+  margin-bottom: 15px;
+  color: #1e40af;
+  font-size: 18px;
+  text-align: center;
+}
+
+.esteenlace {
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #e0e7ff;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.esteenlace:hover {
+  background-color: #c7d2fe;
+}
+
+.ultimospacientes a {
+  text-decoration: none;
+  color: #1e293b;
+  font-weight: 500;
+}
+.imprimiresto {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #e0e7ff;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+/* Mantener estilos del suggestions box */
+.medico {
+  position: relative;
+}
+
+.suggestionsBox {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  max-height: 200px;
+  overflow-y: auto;
+  color: black;
+}
+.flex {
+  display: flex;
+  gap: 10px;
+}
+.primero {
+  width: 100%;
+}
+.action-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: 2px solid #2563eb;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+}
+.form2{
+    width: 100%;
+    max-width: 700px;
+    margin: 0px auto;
+}
+.padding{
+    padding: 10px;
+}
+/* Ajustes responsive */
+@media (max-width: 768px) {
+  .contenedor {
+    padding: 15px;
+  }
+
+  .contenedor2 {
+    flex-direction: column;
+  }
+
+  .form-principal {
+    width: 100%;
+  }
+
+  .ultimospacientes {
+    width: 100%;
+    margin-top: 20px;
+    position: static;
+  }
+  .flex {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,15 @@
+.tabla_emisor{
+    width: 500px;
+}
+
+.td_title{
+    width: 180px;
+    height: 25px;
+    text-align: left;
+}
+
+.td_content{
+    width: 320px;
+    height: 25px;
+    text-align: left;
+}

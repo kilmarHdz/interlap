@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+    color: #333;
+}
+
+.form-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.tituloverde {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+.container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-textarea {
+    resize: vertical;
+}
+
+.primero {
+    width: 30%;
+    position: relative;
+    /* background-color: red; */
+}
+
+.segundo {
+    width: 40%;
+    position: relative;
+    /* background-color: green; */
+}
+
+.form-hors {
+    width: 20%;
+}
+
+.divs-par {
+    display: flex;
+    gap: 10px;
+}
+
+.dos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.responsive {
+    width: 40%;
+}
+
+.normal-p,
+.normal-s {
+    width: 50%;
+}
+
+.interlap {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.submit-button:hover {
+    background-color: #2563eb;
+}
+
+#infopaciente {
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.suggestionsBox {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-height: 200px;
+    overflow-y: auto;
+    width: 100%;
+    margin-top: 5px;
+    display: none;
+    text-align: justify;
+    color: black;
+    /* Hide by default, show via JavaScript */
+}
+
+.suggestionList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.suggestionList li {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.suggestionList li:hover {
+    background-color: #f3f4f6;
+}
+
+.form-group {
+    position: relative;
+    /* Ensure suggestions are positioned relative to input */
+}
+
+@media (max-width: 768px) {
+    .form-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .primero {
+        width: 100%;
+    }
+    .segundo {
+        width: 100%;
+    }
+
+    .justify {
+        margin-left: 0;
+    }
+
+    .responsive {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .rightdiv2{
+        margin: 10px;
+    }
+}

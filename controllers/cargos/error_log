@@ -1,0 +1,72 @@
+[20-Feb-2026 11:25:46 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:25:46 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:16 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:16 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:18 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:18 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:23 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:23 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:27 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:27 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:31 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[20-Feb-2026 11:26:31 America/Boise] PHP Warning:  Undefined variable $des5 in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1379
+[21-Feb-2026 14:00:55 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:00:57 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:01:35 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:02:08 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:02:30 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:07:17 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:07:56 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:08:23 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:08:43 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:08:45 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:1570
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(1570): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 1570
+[21-Feb-2026 14:16:16 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:3080
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(3080): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 3080
+[21-Feb-2026 14:16:20 America/Boise] PHP Fatal error:  Uncaught TypeError: number_format(): Argument #1 ($num) must be of type float, string given in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php:3080
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php(3080): number_format('1,591.5', 2, '.', '')
+#1 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/cargos/autoload_cargos.php on line 3080

@@ -1,0 +1,155 @@
+/* -------------------------------Pacientes > Agregar Pacientes------------------------------- */
+.recuadrogris_add_pac {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding: 0 5px 0 3px;
+    border-radius: 5px 5px 5px 5px;
+    -webkit-border-radius: 5px 5px 5px 5px;
+    -moz-border-radius: 5px 5px 5px 5px;
+    -ms-border-radius: 5px 5px 5px 5px;
+    -o-border-radius: 5px 5px 5px 5px;
+}
+
+.esteenlace a{
+    text-decoration:none;
+}
+
+.esteenlace a:hover{
+    color:#990000;
+}
+
+.botonazul_add_pac{
+    height:34px; 
+    font-weight:bold; 
+    background:url(../img/button.gif) repeat-x 0 0; 
+    border:none;
+    color:#FFFFFF; 
+    text-shadow:1px 1px #45add8;
+    vertical-align:middle;
+    border-radius: 10px; 
+}
+/* --------------------------------------------------------------------------------------- */
+/* ----------------------------------Nuevos Botones--------------------------------------- */
+.new_btn_principal{
+    background-color: #2051a1;
+    font-size: 13px;
+    font-weight:bold;
+    padding: 7px 10px;
+    height: 35px;
+    text-decoration: none;
+    border-top: #FFFFFF 2px solid;
+    border-left: #FFFFFF 2px solid;
+    border-right: #FFFFFF 2px solid;
+    border-bottom: #FFFFFF 2px solid;
+    color:#FFFFFF;
+    text-shadow:1px 1px #6F6F6F;
+    vertical-align:middle;
+    border-radius: 10px;
+    cursor: pointer;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.new_btn_principal2{
+    background-color: #126E1F;
+    font-size: 13px;
+    font-weight:bold;
+    padding: 7px 10px;
+    height: 35px;
+    text-decoration: none;
+    border-top: #FFFFFF 2px solid;
+    border-left: #FFFFFF 2px solid;
+    border-right: #FFFFFF 2px solid;
+    border-bottom: #FFFFFF 2px solid;
+    color:#FFFFFF;
+    text-shadow:1px 1px #6F6F6F;
+    vertical-align:middle;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.new_btn_principal:hover {
+    background-color: #133163;
+}
+
+.btnrojo{
+    background-color: #FF3E33;
+    font-size: 13px;
+    font-weight:bold;
+    padding: 7px 10px;
+    height: 20px;
+    text-decoration: none;
+    border-top: #FFFFFF 2px solid;
+    border-bottom: #FFFFFF 2px solid;
+    color:#FFFFFF;
+    text-shadow:1px 1px #6F6F6F;
+    vertical-align:middle;
+    border-radius: 10px;
+}
+/* --------------------------------------------------------------------------------------- */
+
+.boton_pantalla_principal{
+    font-size:11px;
+     font-family:Verdana,sans-serif;
+     font-weight:bold;
+     color:#888888;
+     background-color:#EEEEEE;
+     border-style:solid;
+     border-color:#BBBBBB;
+     border-width:1px;
+     border-radius:10px;
+  }
+  
+  .right_content_pantallas{
+    border-radius: 15px;
+    border: solid 2px #979797;
+    width:1000px;
+    height:auto;
+    float:left;
+    padding: 4px 0 0 25px;
+    background-color:#FFF;
+    margin-top:-10px;
+}
+
+.right_content_pantalla_recepcion{
+    border-radius: 15px;
+    border: solid 2px #979797;
+    width:1175px;
+    height:auto;
+    float:left;
+    padding: 4px 0 0 25px;
+    background-color:#FFF;
+    margin-top:-10px;
+}
+
+.header_right_pantallas{
+	width:200px;
+	float:right;
+	position:relative;
+	top:25px;
+	text-align:right;
+	padding-right:30px;
+    color:#ffffff;
+    font-size:21px;
+}
+
+.mainmenu_pantallas{
+	margin:0;
+	list-style:none;
+	position:relative;
+	top: 35px;
+	float: left;
+	left: 0px;
+}
+
+.recuadrogris_add_nota_enf{
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+}

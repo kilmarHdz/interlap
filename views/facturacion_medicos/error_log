@@ -1,0 +1,6 @@
+[19-Feb-2026 07:23:32 America/Boise] PHP Warning:  Undefined variable $usuario_conectado in /home1/bariatr5/public_html/interlap/interlap/sistema/views/facturacion_medicos/descargar_pdf_dte.php on line 28
+[19-Feb-2026 07:23:32 America/Boise] PHP Warning:  Trying to access array offset on value of type null in /home1/bariatr5/public_html/interlap/interlap/sistema/models/facturacion_medicos/mFacturacionMedicos.php on line 1664
+[19-Feb-2026 07:23:51 America/Boise] PHP Warning:  Undefined variable $usuario_conectado in /home1/bariatr5/public_html/interlap/interlap/sistema/views/facturacion_medicos/descargar_pdf_dte.php on line 28
+[19-Feb-2026 07:23:51 America/Boise] PHP Warning:  Trying to access array offset on value of type null in /home1/bariatr5/public_html/interlap/interlap/sistema/models/facturacion_medicos/mFacturacionMedicos.php on line 1664
+[19-Feb-2026 07:24:52 America/Boise] PHP Warning:  Undefined variable $usuario_conectado in /home1/bariatr5/public_html/interlap/interlap/sistema/views/facturacion_medicos/descargar_pdf_dte.php on line 28
+[19-Feb-2026 07:24:52 America/Boise] PHP Warning:  Trying to access array offset on value of type null in /home1/bariatr5/public_html/interlap/interlap/sistema/models/facturacion_medicos/mFacturacionMedicos.php on line 1664

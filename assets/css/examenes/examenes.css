@@ -1,0 +1,31 @@
+.ver_labs{
+    background:url('../images/ver.png') no-repeat top;
+    width: 94px;
+    height: 23px;
+    color:white;
+    font-weight:bold;
+    border:none;
+    font:13px/1.3 'Segoe UI',Arial, sans-serif;
+}
+
+.ocultar_labs{
+    background:url('../images/ocultar.png') no-repeat top;
+    width: 94px;
+    height: 23px;
+    color:white;
+    font-weight:bold;
+    border:none;
+    font:13px/1.3 'Segoe UI',Arial, sans-serif;
+}
+
+.recetasrapidas_labs{
+    border:none;
+}
+    
+.recuadrogris_labs{
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:10px 10px 10px 10px;
+    width:670px;
+    border-radius: 5px;
+}

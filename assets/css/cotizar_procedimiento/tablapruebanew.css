@@ -1,0 +1,16 @@
+
+.crud {
+    min-width: 600px;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    font-size: 14px;
+}
+
+.crud th,
+.crud td {
+    padding: 8px 5px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    white-space: nowrap;
+}

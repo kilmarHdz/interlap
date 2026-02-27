@@ -1,0 +1,383 @@
+* {
+  margin: 0px;
+
+  padding: 0px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+
+  background-color: #f4f4f4;
+
+  padding: 10px;
+}
+
+.tabla-datos {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background-color: #fff;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  margin-bottom: 20px;
+}
+
+.tabla-dato {
+  padding: 15px;
+
+  border: 1px solid #ddd;
+
+  vertical-align: top;
+}
+
+.titulo {
+  text-align: center;
+
+  font-size: 1.2em;
+
+  color: rgb(255, 255, 255);
+
+  /* margin-bottom: 10px; */
+
+  background-color: #2d54bb;
+
+  width: 100%;
+
+  max-width: 400px;
+
+  margin: 0 auto;
+
+  padding: 5px;
+
+  border-radius: 7px;
+
+  height: 40px;
+}
+
+.alerta {
+  color: #990000;
+}
+
+.tabla-conteo {
+  width: 100%;
+  /* max-width: 350px; */
+  border-collapse: collapse;
+}
+
+.tabla-conteo td {
+  padding: 8px;
+
+  text-align: center;
+
+  border: 1px solid #ddd;
+}
+
+.tabla-conteo-campo {
+  font-weight: bold;
+
+  font-size: 16px;
+}
+
+.tabla-conteo-total {
+  background-color: #f0f8ff;
+}
+
+.tabla-conteo-paciente {
+  background-color: #ffecf0;
+}
+
+.observaciones {
+  font-size: 15px;
+
+  margin-top: 20px;
+}
+
+.contenedor2 {
+  background-color: #f2f4f4;
+
+  padding: 10px;
+
+  border-radius: 10px;
+}
+
+.nombre {
+  background-color: #494e4e;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  width: 100%;
+
+  font-weight: bold;
+
+  font-size: 25px;
+}
+
+.imagen img {
+  width: 80px;
+
+  height: 80px;
+}
+
+.edad {
+  color: black;
+
+  padding: 5px;
+
+  background-color: #f0f8ff;
+
+  border-radius: 10px;
+
+  font-weight: 200;
+}
+
+.datos {
+  width: 100%;
+
+  background-color: #fdfefe;
+
+  border-radius: 10px;
+
+  padding: 10px;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.flex {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 10px;
+}
+
+.block {
+  display: grid;
+
+  gap: 5px;
+
+  padding: 10px;
+
+  /* background-color: #111e42; */
+
+  width: 100%;
+}
+
+.block2 {
+  width: 50%;
+
+  /* background-color: rgb(218, 136, 136); */
+}
+
+.prueba {
+  display: grid;
+
+  grid-template-columns: auto 1fr;
+
+  align-items: center;
+
+  width: 100%;
+
+  max-width: 200px;
+
+  font-size: 20px;
+}
+
+.prueba2 {
+  display: grid;
+
+  grid-template-columns: auto 1fr;
+
+  align-items: center;
+
+  width: 100%;
+
+  max-width: 400px;
+}
+
+.prueba3 {
+  display: grid;
+
+  grid-template-columns: auto 1fr;
+
+  align-items: center;
+
+  width: 100%;
+
+  max-width: 700px;
+
+  font-size: 25px;
+}
+
+.label {
+  text-align: left;
+
+  margin-right: 10px;
+
+  font-style: italic;
+
+  color: #616a6b;
+
+  font-weight: bold;
+}
+
+.value {
+  text-align: right;
+}
+
+.pais img {
+  width: 50px;
+
+  height: 50px;
+
+  border-radius: 50%;
+}
+
+.verde {
+  background-color: #2dc75b;
+
+  padding: 20px;
+}
+
+.azul {
+  background-color: #4da2ff;
+
+  padding: 20px;
+}
+
+.anaranjado {
+  background-color: #c77f2d;
+
+  padding: 20px;
+}
+
+.negro {
+  background-color: black;
+
+  padding: 20px;
+}
+
+.alineado {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 5px;
+
+  font-size: 21px;
+}
+
+.label2 {
+  text-align: left;
+
+  font-style: italic;
+
+  font-weight: bold;
+
+  margin-right: 10px;
+
+  color: #616a6b;
+
+  width: 100%;
+}
+
+.flexbeetwen {
+  display: flex;
+
+  gap: 10px;
+
+  /* background-color: #2dc75b; */
+
+  width: 100%;
+
+  justify-content: space-between;
+
+  margin: 0px auto;
+}
+
+.value2 {
+  text-align: left;
+
+  flex-grow: 1;
+
+  width: 100%;
+
+  /* background-color: red;   */
+}
+
+.flexx {
+  display: flex;
+
+  gap: 10px;
+
+  justify-content: space-between;
+}
+.nombre2 {
+  font-weight: bold;
+  font-size: clamp(14px, 2.5vw, 18px);
+  background-color: #494e4e;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 5px;
+  width: 100%;
+  max-width: 400px;
+  height: 50px;
+  gap: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.edad2 {
+  color: black;
+  padding: 5px;
+  font-size: clamp(14px, 2.5vw, 14px);
+  background-color: #f0f8ff;
+  border-radius: 10px;
+  font-weight: 200;
+}
+.datos2 {
+  display: flex;
+  gap: 10px;
+}
+
+.datos2 > * {
+  flex: 1;
+  width: 50%;
+}
+.observaciones2 {
+  /* background-color: #616a6b; */
+  padding: 10px;
+}
+@media (max-width: 600px) {
+  .flex {
+    display: flex;
+    flex-direction: column;
+  }
+  .textquirofano {
+    font-size: 15px;
+  }
+  .verde,
+  .azul,
+  .anaranjado,
+  .negro {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+}

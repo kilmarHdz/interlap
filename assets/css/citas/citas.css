@@ -1,0 +1,39 @@
+.btn_asistio{
+    background-color: #5dc6f1;
+    font-size: 13px;
+    font-weight:bold;
+    padding: 7px 10px;
+    height: 30px;
+    text-decoration: none;
+    border-top: #FFFFFF 2px solid;
+    border-bottom: #FFFFFF 2px solid;
+    color:#FFFFFF;
+    text-shadow:1px 1px #6F6F6F;
+    vertical-align:middle;
+    border-radius: 10px;
+}
+
+.recuadrotitulo_addhon{
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+    width:525px;
+}
+
+.recuadro_content_addhon{
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+    width:525px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.titulo_addhon{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #a4bc44;
+    font-size: 18px;
+    font-weight: bold;
+}

@@ -1,0 +1,14 @@
+.recuadrogris {
+    background-color:#fff;
+    border: solid 1px #0387d1;
+    border-radius: 5px;
+    padding:5px 5px 5px 5px;
+    width:70vh;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+}

@@ -1,0 +1,441 @@
+:root {
+    --primary-color: #2d54bb;
+    --secondary-color: #f0f4f8;
+    --text-color: #1a365d;
+    --hover-color: #3b7cec;
+    --transition-speed: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: #f7fafc;
+    margin-top: 100px;
+    margin-left: 300px;
+}
+
+.barra-lateral {
+    background-color: var(--primary-color);
+    width: 100%;
+    top: 0;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nombre-pagina {
+    position: absolute;
+    left: 15px;
+}
+
+.icon_size {
+    width: 250px;
+    height: 70px;
+    object-fit: contain;
+    transition: transform var(--transition-speed);
+}
+
+.icon_size:hover {
+    transform: scale(1.05);
+}
+
+.navegacion {
+    background-color: white;
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    overflow-y: auto;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    transition: all var(--transition-speed);
+    padding-top: 100px;
+    z-index: 900;
+}
+
+.hamburger-btn {
+    display: none;
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1100;
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all var(--transition-speed);
+}
+
+.hamburger-btn:hover {
+    background-color: var(--hover-color);
+}
+
+.hamburger-btn span {
+    display: block;
+    width: 22px;
+    height: 3px;
+    background-color: white;
+    margin: 5px auto;
+    transition: all var(--transition-speed);
+    transform-origin: center;
+}
+
+.hamburger-btn.active span:nth-child(1) {
+    transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.hamburger-btn.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger-btn.active span:nth-child(3) {
+    transform: rotate(45deg) translate(-5px, -6px);
+}
+
+.menu_principal {
+    list-style: none;
+    padding: 20px;
+}
+
+.spanmenu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+}
+
+.spanmenu:hover {
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.submenu {
+    list-style: none;
+    display: none;
+    background-color: white;
+    border-radius: 8px;
+    margin-top: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.links_menu {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    background-color: #eeeeee;
+    color: var(--text-color);
+    border-radius: 8px;
+    transition: all var(--transition-speed);
+}
+
+.links_menu:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+@media screen and (max-width: 1100px) {
+    body {
+        margin-left: 0;
+    }
+
+    .navegacion {
+        left: -300px;
+        transition: transform var(--transition-speed) ease;
+    }
+
+    .navegacion.active {
+        transform: translateX(300px);
+    }
+
+    .hamburger-btn {
+        display: block;
+    }
+
+    .icon_size {
+        width: 200px;
+        height: 50px;
+    }
+
+    .nombre-pagina {
+        display: none;
+    }
+}
+
+.usuario {
+    position: absolute;
+    right: 10px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    cursor: pointer;
+    color:#fff;
+}
+
+.usuario img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+
+.info-usuario {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+}
+
+.nombre-email .nombre {
+    font-weight: bold;
+    color: #333;
+}
+
+.usuario ion-icon {
+    color: #6c757d;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    width: 200px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    z-index: 10;
+    margin-top: 10px;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #f0f0f0;
+}
+
+.dropdown-item ion-icon {
+    margin-right: 10px;
+    color: #6c757d;
+}
+
+@media screen and (max-width: 1100px) {
+    .usuario {
+        display: none;
+    }
+}
+
+.pacientes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchbar2 {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.searchbar3 {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+#miInput {
+    display: block;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+#miInput:focus {
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 123, 255, 0.5);
+    border: 1px solid #007bff;
+}
+
+#miInput2 {
+    display: block;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+#miInput2:focus {
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 123, 255, 0.5);
+    border: 1px solid #007bff;
+}
+
+#inputCiru {
+    display: none;
+    margin-top: 10px;
+    border-radius: 10px;
+    height: 30px;
+    width: auto;
+    border: none;
+}
+
+.search-wrapper {
+    display: flex;
+}
+
+.search-container {
+    position: relative;
+}
+
+.suggestionsBox {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 5px;
+    z-index: 10;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    max-height: 500px;
+    overflow-y: auto;
+}
+.suggestionsBoxx {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 5px;
+    z-index: 10;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.suggestionsBox2 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 5px;
+    z-index: 10;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.suggestionList li,
+.suggestionList2 li,
+.suggestionListt li {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+}
+
+.suggestionList li:hover,
+.suggestionList2 li:hover,
+.suggestionListt li:hover {
+    background-color: #f0f0f0;
+}
+
+.prueba {
+    color: #bd2424;
+    text-decoration: none;
+    list-style-type: none;
+    overflow: hidden;
+}
+
+.prueba2 {
+    color: #333;
+    text-decoration: none;
+    list-style-type: none;
+    overflow: hidden;
+}
+#suggestions_coti a{
+    color: black;
+    text-decoration: none;
+}
+.hidden{
+    display: none;
+}
+.azules{
+    background-color: var(--primary-color);
+    color: white;
+}
+@media screen and (max-width: 1100px) {
+    #miInput, #miInput2 {
+        display: none;
+    }
+    
+    #miInput.active, #miInput2.active {
+        display: block;
+    }
+}
+@media(max-width:900px){
+    .hidden{
+        display: block;
+    }
+}

@@ -1,0 +1,9 @@
+.recuadro_evaluacion {
+    background-color:#c5e2f6;
+    border: solid 1px #00aae4;
+    padding:10px 10px 10px 10px;
+    width:350px;
+    position: relative;
+    left: 12px;
+    top: 20px;
+}

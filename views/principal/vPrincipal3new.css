@@ -1,0 +1,111 @@
+.contenedor {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+.card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  padding: 15px;
+  position: relative;
+  padding-left: 100px;
+  margin-bottom: 10px;
+}
+.card2 {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  padding: 15px;
+  position: relative;
+  margin-bottom: 10px;
+}
+.section-card-one,  .section-card-two{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.fecha-wrapper {
+  position: absolute;
+  left: -90px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.fecha-dia {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.fecha-mes {
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.fecha-hora {
+  font-size: 12px;
+  color: #666;
+}
+
+.section-card-one::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 0;
+  height: 100%;
+  width: 5px;
+  background-color: #a52a2a;
+  border-radius: 3px;
+}
+.section-card-two::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 0;
+  height: 100%;
+  width: 5px;
+  background-color: #a79898;
+  border-radius: 3px;
+}
+
+.cirugia {
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+
+.paciente {
+  font-size: 14px;
+  color: #666;
+}
+.sections-container{
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.cirugias-hoy, 
+.cirugias-manana, 
+.consultas-hoy, 
+.consultas-manana,
+.ultimos-pacientes,
+.cumpleanos{
+  width: calc(50% - 5px);
+}
+.textcirugia{
+  background-color: #666;
+  color: #ffffff;
+  padding: 5px;
+  text-align: center;
+  margin-bottom: 10px;
+}

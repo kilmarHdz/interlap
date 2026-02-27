@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+#segurodiv{
+    width: 100%;
+}
+.primero {
+    margin: 10px;
+    display: flex;
+    gap: 20px;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: auto;
+    padding: 10px;
+}
+
+.contenedorinfo {
+    background-color: #f8fafc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    text-align: justify;
+    border-radius: 10px;
+    color: #4a5568;
+}
+.etiquetap{
+    color: #2c5282;
+}
+.botonazul {
+    background-color: #3b82f6;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+@media (max-width:900px) {
+    .primero {
+        display: block;
+    }
+}
+.action-buttons {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: 2px solid #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+}
+
+.btn-secondary {
+    background-color: white;
+    color: #2563eb;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: 2px solid #2563eb;
+}
+
+.btn-secondary:hover {
+    background-color: #f8fafc;
+    color: #1d4ed8;
+    border-color: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+}
+
+/* Separator style */
+.button-separator {
+    color: #94a3b8;
+    font-weight: 300;
+}
+#estadiv {
+    display: block !important;
+}
+.oculto {
+    display: none;
+}
+.btn-primarymini{
+    padding: 5px;
+}
+.seccion{
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: flex-start;
+}
+.egreso-section{
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+}
+.start{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+.diagnostico-box{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+    width: 100%;
+    margin-bottom: 10px;
+}
+.info-grupo{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+    width: 100%;
+    margin-bottom: 10px;
+}
+.diagnostico-box, .info-grupo {
+    flex: 1 1 calc(33.333% - 25px); /* This makes items take up roughly 1/3 of the space */
+    min-width: 300px; /* Prevents items from getting too narrow */
+    margin-bottom: 10px;
+}
+
+/* Target first three items to ensure they're in first row */
+.diagnostico-box:nth-child(-n+3),
+.info-grupo:nth-child(-n+3) {
+    max-width: calc(33.333% - 25px);
+}
+
+/* Target last two items to ensure they're in second row */
+.diagnostico-box:nth-child(n+4),
+.info-grupo:nth-child(n+4) {
+    max-width: calc(50% - 25px); /* Makes the last two items take up half the space */
+}
+@media (max-width: 640px) {
+    .action-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .button-separator {
+        display: none;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        text-align: center;
+    }
+}
+@media (max-width: 900px) {
+    .primero {
+        flex-direction: column;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 640px) {
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        text-align: center;
+    }
+
+    .button-separator {
+        display: none;
+    }
+}

@@ -1,0 +1,243 @@
+.right_content2 {
+    border-radius: 15px;
+    border: solid 2px #979797;
+    width: 750px;
+    height: auto;
+    float: left;
+    padding: 20px 0 0 30px;
+    background-color: #FFF;
+}
+
+.right_contentForms {
+    border-radius: 15px;
+    border: solid 2px #979797;
+    /* width: 720px; */
+    width: 101.83875530410184vh;
+    height: auto;
+    float: left;
+    padding: 20px 0 0 30px;
+    background-color: #FFF;
+}
+
+.contenedor {
+    display: flex;
+    width:95%; 
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+.columna {
+    flex: 1;
+    padding: 20px
+}
+
+.columna-izquierda {
+    background-color: #fff;
+    border-right: 2px solid #CECECE;
+    margin-left: 0px;
+    padding-left: 0px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+.columna-derecha {
+    background-color: #fff;
+    margin-left: 20px;
+    padding-left: 20px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+.espacio {
+    padding-left: 0px;
+}
+
+.espacio a{
+    /* padding-left: 10%; */
+    /* display: block; */
+    margin-left: 10px;
+}
+
+.recuadrogris2 {
+    background-color:#f6f9ca;
+    border: solid 1px #0387d1;
+    border-radius: 5px;
+    padding:5px 5px 5px 5px;
+    width:280px;
+}
+
+.recuadrogriss2 {
+    background-color:#D7D6D6;
+    border: solid 1px #0387d1;
+    border-radius: 5px;
+    padding:5px 5px 5px 5px;
+    width:250px;
+}
+
+.recuadroControl {
+    background-color: #45B250;
+    border: solid 1px #0387d1;
+    border-radius: 5px;
+    padding:5px 5px 5px 5px;
+    width:280px;
+}
+
+.recuadroSubsecuente {
+    background-color:#9FE0FD;
+    border: solid 1px #0387d1;
+    border-radius: 5px;
+    padding:5px 5px 5px 5px;
+    width:280px;
+}
+
+.recuadroInterconsulta {
+    background-color:#C4C0BF;
+    border: solid 1px #524F4F;
+    border-radius: 5px;
+    padding:5px 5px 5px 5px;
+    width:280px;
+}
+
+.recuadroForms {
+    background-color: #f6f9ca;
+    border: solid 1px #95cc0e;
+    padding: 5px 5px 5px 5px;
+    /* width: 680px; */
+    width: 96.18104667609619vh;
+    border-radius: 5px;
+}
+
+.alinearBtn {
+    padding-top: 8.1px;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgSmall {
+    height: 27px;
+    width: 28px;
+}
+
+.styleBtn {
+    font-size: 13px;
+    font-weight:bold;
+    padding: 4px 10px;
+    height: 40px;
+    text-decoration: none;
+    border-top: #FFFFFF 2px solid;
+    border-left: #FFFFFF 2px solid;
+    border-right: #FFFFFF 2px solid;
+    border-bottom: #FFFFFF 2px solid;
+    color:#FFFFFF;
+    text-shadow:1px 1px #6F6F6F;
+    vertical-align:middle;
+    border-radius: 10px;
+    margin: 0px 5px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    cursor: pointer;
+}
+
+.BtnNav {
+    padding: 10px 22px;
+    margin: 5px 10px; /* Ajusta el segundo valor para cambiar la separación horizontal */
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight:bold;
+    text-decoration: none;
+    text-shadow:1px 1px #6F6F6F;
+}
+
+.BtnNavSmall {
+    padding: 10px 22px;
+    margin: 5px 10px; /* Ajusta el segundo valor para cambiar la separación horizontal */
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight:bold;
+    text-decoration: none;
+    text-shadow:1px 1px #6F6F6F;
+}
+
+.recuadro-diagnosticos {
+    border: 1px solid #95cc0e;
+    border-radius: 5px;
+    background-color: #fff;
+    margin-top: 1vh;
+}
+
+.btn-eliminar {
+    background-color: #6F6F6F;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-left: 2.828854314002829vh;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 11px;
+    border-radius: 2vh;
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    background-color: red;
+    color: white;
+}
+
+.lista-diagnostico {
+    margin-top: 1.4144271570014144vh;
+}
+
+.azulNav {
+    background-color: #2051a1;
+    padding: 10px 30px;
+}
+
+.azulNav:hover {
+    background-color: #133163;
+}
+
+.azul{
+    background-color: #2051a1;
+}
+
+.rojo {
+    background-color: #EC5331;
+}
+
+.gris {
+    background-color: #757372 ;
+}
+
+.verde {
+    background-color: #45B250 ;
+    padding: 4px 22px;
+}
+
+.verde:hover {
+    background-color: green;
+}
+
+.rojo:hover {
+    background-color: red;
+}
+
+.gris:hover {
+    background-color: #524F4F;
+}
+
+.azul:hover {
+    background-color: #133163;
+}

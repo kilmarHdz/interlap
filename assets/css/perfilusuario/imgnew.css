@@ -1,0 +1,10 @@
+.contenedorform{
+    background-color: aliceblue;
+    padding: 10px;
+}
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+}

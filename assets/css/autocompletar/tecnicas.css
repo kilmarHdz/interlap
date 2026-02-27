@@ -1,0 +1,47 @@
+.ver {
+    background:url('../../images/ver.png') no-repeat top;
+    width: 94px;
+    height: 23px;
+    color:white;
+    font-weight:bold;
+    border:none;
+    font:13px/1.3 'Segoe UI',Arial, sans-serif;
+}
+
+.ocultar {
+    background:url('../../images/ocultar.png') no-repeat top;
+    width: 94px;
+    height: 23px;
+    color:white;
+    font-weight:bold;
+    border:none;
+    font:13px/1.3 'Segoe UI',Arial, sans-serif;
+    
+}
+
+.recetasrapidas {
+    border:none;}
+
+.recuadrogris {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:5px 5px 5px 5px;
+    width:680px;
+}
+
+.no-move .highslide-header .highslide-move {
+    display: none;
+}
+
+.recuadrogris_tecnicas {
+    background-color:#efefef;
+    border: solid 1px #8f8f8f;
+    padding:5px 5px 5px 5px;
+    border-radius: 8px;
+}
+
+.recuadrogris_auto_tecnicas {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:10px 10px 10px 5px;
+}

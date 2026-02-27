@@ -1,0 +1,56 @@
+<?php
+
+    require_once(__DIR__ . '/../../models/conexion-latin1.php');
+
+    require_once(__DIR__ . '/../../models/historia_clinica/mHistoriaClinica.php');
+
+
+
+    $historiaClinica = new historiaClinica();
+
+    if(isset($_POST['queryString'])) {
+
+        $queryString = ($_POST['queryString']);
+
+        $queryString = utf8_decode($queryString);
+
+
+
+        if(strlen($queryString) > 0) {
+
+            $query = $historiaClinica->tipoCirugiaAutocompletar($conx, $queryString);
+
+            if($query){
+
+                while($result = mysqli_fetch_array($query)) {
+
+                    echo "<li onclick=\"selectData('" . $result['nombre'] . "')\">" . $result['nombre'] . "</li>";
+
+                }
+
+            } else {
+
+                echo "Hubo un problema con la busqueda";
+
+            }
+
+        }
+
+    }else{
+        echo "<script>top.location.replace('../../index.php?acc=vlogin');</script>";
+        
+    }
+
+?>
+
+
+
+<script>
+
+    function selectData(nombre) {
+
+        document.getElementById('tipodecirugia').value = nombre;
+
+    }
+
+</script>

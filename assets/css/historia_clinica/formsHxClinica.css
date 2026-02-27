@@ -1,0 +1,83 @@
+.input-container {
+    position: relative;
+    display: inline-block;
+}
+
+.input-format {
+    position: absolute;
+    top: 0;
+    left: 3vh;
+    padding: 5px;
+    pointer-events: none;
+    color: #aaa; /* Color del formato de fondo */
+    font-size: 15px;
+    transition: opacity 0.3s ease; /* Agregamos una transición de opacidad */
+    opacity: 1; /* Inicialmente visible */
+}
+
+#pa1a {
+    padding: 5px;
+    width: 100px; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#pulso1a {
+    padding: 5px;
+    width: 100px; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#fr1a {
+    padding: 5px;
+    width: 100px; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#t1a {
+    padding: 5px;
+    width: 100px; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#tipodecirugia {
+    padding: 5px;
+    width: 50vh; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#estatura {
+    padding: 5px;
+    width: 100px; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.input-style {
+    padding: 5px;
+    width: 100px; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.textarea-style {
+    padding: 5px;
+    /*width: 100px; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.select-style {
+    padding: 5px;
+    width: 50vh; /* Ajusta el ancho según tus necesidades */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#diagAdicional {
+    display: none;
+}

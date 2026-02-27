@@ -1,0 +1,10 @@
+
+.input-invalid {
+    border-color: red;
+    border-radius: 5px;
+}
+
+.input-valid {
+    border-color: greenyellow;
+    border-radius: 5px;
+}

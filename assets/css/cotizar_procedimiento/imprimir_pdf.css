@@ -1,0 +1,77 @@
+.recuadrogris {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:10px 10px 10px 10px;
+    width:650px;
+}
+
+.establa{
+    border: 1px solid #0387d1;
+}
+
+.tituloverde{
+    color:#a4bf40;
+    font-size:18px;
+}
+
+.tituloazul{
+    color:#0387d1;
+    font-size:22px;
+    text-decoration:none;
+}
+
+.tituloazul a img{
+    color:#0387d1;
+    font-size:22px;
+    text-decoration:none;
+    border:none;
+}
+
+.textoazul{
+    color:#0387d1;
+}
+
+.textoverdepeq{
+    color:#a4bf40;
+    font-size:14px;
+}
+
+.botonazul{
+    height:34px;
+    font-weight:bold;
+    background:url(img/button.gif) repeat-x 0 0;
+    border:none;color:#FFFFFF;
+    text-shadow:1px 1px #45add8;
+    vertical-align:middle;
+    border-radius: 10px;
+}
+
+.foto img{
+    width:115px;
+    height:auto;
+}
+
+.esta_tabla{
+    font-family: Arial, Helvetica, sans-serif;
+    border: solid 1px #0387d1;
+    width: 575px;
+}
+
+.este_th{
+    color: #ffffff;
+    font-size:14px;
+    background-color:#0176b5;
+}
+
+.este_td{
+    background-color:#95d8fb;
+}
+
+.este_td2{
+    background-color:#95d8fb;
+    font-weight: bold;
+}
+
+.letra{
+    font-family: Arial, Helvetica, sans-serif;
+}

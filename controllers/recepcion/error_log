@@ -1,0 +1,35 @@
+[21-Feb-2026 01:47:03 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/recepcion/refreshonline4.php(64): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:03 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/recepcion/refreshonline4.php(64): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:03 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/recepcion/refreshonline4.php(64): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:03 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/recepcion/refreshonline4.php(64): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20
+[21-Feb-2026 01:47:17 America/El_Salvador] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php:20
+Stack trace:
+#0 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(20): mysqli->__construct('localhost', 'bariatr5_interl...', '29$$10Interlap', 'bariatr5_interl...')
+#1 /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php(84): Conexion2->Conectar()
+#2 /home1/bariatr5/public_html/interlap/interlap/sistema/controllers/recepcion/refreshonline4.php(64): require_once('/home1/bariatr5...')
+#3 {main}
+  thrown in /home1/bariatr5/public_html/interlap/interlap/sistema/models/conexion-latin1.php on line 20

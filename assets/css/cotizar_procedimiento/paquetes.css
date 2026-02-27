@@ -1,0 +1,46 @@
+.recuadrogris_paquetes {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:10px 10px 10px 10px;
+    width:750px;
+}
+
+.recuadrogris_paquetes2 {
+    background-color:#f6f9ca;
+    border: solid 1px #95cc0e;
+    padding:10px 10px 10px 10px;
+    width:725px;
+    border-radius: 10px 10px 10px 10px;
+}
+
+.establa_paquetes{
+border: 1px solid #0387d1;
+}
+
+.esta_tabla_paquetes{
+    border: solid 1px #0387d1;
+    width: 600px;
+    
+}
+
+.este_th_paquetes{
+    color: #ffffff;
+    font-size:14px;
+    background-color:#0176b5;
+}
+
+.este_td_paquetes{
+    background-color:#95d8fb;
+}
+
+.este_td2_paquetes{
+    background-color:#95d8fb;
+    font-weight: bold;
+}
+
+.imprimir_pdf{
+    background-color: white; 
+    width: 800px; 
+    height: auto;
+    padding: 15px 10px 10px 15px;
+}

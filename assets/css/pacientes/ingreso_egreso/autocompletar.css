@@ -1,0 +1,59 @@
+.suggestionsBox2 {
+    position: relative;
+    left: 380px;
+    margin: 10px 0px 0px 0px;
+    width: 250px;
+    background-color: #212427;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border: 2px solid #000;	
+    color: #fff;
+}
+
+.suggestionsBoxCirugia {
+    position: relative;
+    left: 85px;
+    margin: 10px 0px 0px 0px;
+    width: 250px;
+    background-color: #212427;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border: 2px solid #000;	
+    color: #fff;
+}
+
+.suggestionsBoxAnestesiologo {
+    position: relative;
+    left: 405px;
+    margin: 10px 0px 0px 0px;
+    width: 250px;
+    background-color: #212427;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border: 2px solid #000;	
+    color: #fff;
+}
+
+.suggestionsBoxMedicoEgreso {
+    position: relative;
+    left: 215px;
+    margin: 10px 0px 0px 0px;
+    width: 250px;
+    background-color: #212427;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border: 2px solid #000;	
+    color: #fff;
+}
+
+.suggestionsBoxEnfermeraEgreso {
+    position: relative;
+    left: 215px;
+    margin: 10px 0px 0px 0px;
+    width: 250px;
+    background-color: #212427;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border: 2px solid #000;	
+    color: #fff;
+}

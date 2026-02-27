@@ -1,0 +1,383 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.contenedor {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    display: block;
+    margin: 30px auto;
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.nombre-persona {
+    padding-top: 10px;
+    width: 100%;
+    background-color: #979a9e;
+    height: 80px;
+    justify-content: center;
+    display: flex;
+}
+
+.nombre-persona img {
+    width: 130px;
+    height: 130px;
+    position: relative;
+    right: 0;
+    left: 30%;
+    bottom: 30px;
+}
+
+.divspar {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.primero {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.imgpaises {
+    width: 100px;
+    height: 50px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.imgtodos {
+    height: 25px;
+    width: 25px;
+}
+
+.tercero {
+    width: 100px;
+    height: auto;
+    padding: 5px;
+    background-color: #e5e8e8;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.accesosdirectos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.accesosdirectos>div {
+    width: 100px;
+    text-align: center;
+}
+
+.accesosdirectos img {
+    max-width: 100%;
+    height: auto;
+}
+
+.accesosdirectos p {
+    font-size: 15px;
+}
+
+.swiper-slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.swiper-slide img {
+    max-width: 80px;
+    max-height: 80px;
+    margin-bottom: 10px;
+}
+
+.swiper-slide p {
+    margin: 0;
+    font-size: 12px;
+}
+
+@media screen and (max-width: 1300px) {
+    .accesosdirectos {
+        display: none;
+    }
+
+    .swiper {
+        width: 100%;
+        height: 150px;
+    }
+}
+
+@media screen and (min-width: 1301px) {
+    .swiper {
+        display: none;
+    }
+}
+
+.notas_medicas-info {
+    background-color: #ecf0f1;
+    width: 50%;
+    height: auto;
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 350px;
+    max-height: 100%;
+}
+
+.signos-info {
+    background-color: #ecf0f1;
+    width: 50%;
+    height: 350px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.consultas-info {
+    background-color: #ecf0f1;
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+    padding: 10px;
+    min-height: 400px;
+    max-height: 100%;
+    min-width: 50%;
+}
+
+.azul {
+    color: #2d54bb;
+}
+
+.contenido-medico {
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    position: relative;
+}
+
+.contenido-medico:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 8px;
+    background-color: #2d54bb;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.subsecuente-medico {
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    position: relative;
+}
+
+.subsecuente-medico:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 8px;
+    background-color: #aed6f1;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.interconsulta-medico {
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    position: relative;
+}
+
+.interconsulta-medico:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 8px;
+    background-color: #aef1b2;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.nmedico,
+.imprimirtext,
+.doctor, .cursiva-gris{
+    font-style: italic;
+    color: #99a3a4;
+
+}
+
+.peso,
+.estatura,
+.imc,
+.ta,
+.pulso,
+.fr,
+.temp {
+    display: flex;
+    gap: 10px;
+}
+
+.consultas2 {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    justify-content: center;
+    width: 100%;
+}
+.arriba{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.arriba a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #2d54bb;
+}
+.citas-ind {
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    width: auto;
+    height: auto;
+    text-align: center;
+}
+
+.citas-ind:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 10px;
+    background-color: #2d54bb;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+.citas-ind.realizada:before {
+    background-color: #e5e7e9;
+}
+
+.citas-ind.pendiente:before {
+    background-color: #2d54bb;
+}
+
+.citas-ind.en-progreso:before {
+    background-color: #2dbb5c;
+}
+.signos1{
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+}
+@media (max-width:768px) {
+
+    .medicos {
+        display: block;
+    }
+
+    .contenido-medico,
+    .subsecuente-medico,
+    .interconsulta-medico,
+    .consultas-info {
+        width: 100%;
+        display: block;
+    }
+
+    .notas_medicas-info,
+    .consultas2 {
+        width: 100%;
+        height: auto;
+    }
+
+    .consultas-info {
+        height: auto;
+    }
+
+    .nombre-persona img {
+        display: none;
+    }
+
+    .imgpaises {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media (max-width:1200px) {
+
+    .medicos {
+        display: block;
+    }
+
+    .contenido-medico,
+    .subsecuente-medico,
+    .interconsulta-medico,
+    .consultas-info,
+    .consultas2 {
+        width: 100%;
+        display: block;
+    }
+
+    .consultas-info {
+        height: auto;
+    }
+
+    .notas_medicas-info,
+    .signos-info,
+    .citas-ind,
+    .consultas2 {
+        width: 100%;
+        height: auto;
+    }
+
+    .nombre-persona img {
+        display: none;
+    }
+}

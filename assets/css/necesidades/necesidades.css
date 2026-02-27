@@ -1,0 +1,29 @@
+.esta_tabla_necesidad{
+    border: solid 1px #0387d1;
+    width: 680px;
+
+}
+
+.este_th_necesidad{
+    color: #ffffff;
+    font-size:14px;
+    background-color:#0176b5;
+}
+
+.este_td_necesidad{
+    background-color:#dcffff;
+}
+
+.este_td2_necesidad{
+    background-color:#95d8fb;
+    font-weight: bold;
+}
+
+.imagen_boton_necesidad{
+    background-image: url(http://localhost:8080/INTERLAP-MVC/sistema/assets/images/sinnecesidades.png);
+    background-repeat: no-repeat;
+    height: 28px;
+    width: 210px;
+    border-radius: 10px;
+    border: 0;
+}

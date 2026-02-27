@@ -1,0 +1,70 @@
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 1rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.esta_tabla_cotizacion {
+    min-width: 600px;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    font-size: 14px;
+    background: white;
+}
+
+.este_th_cotizacion {
+    background-color: #0176b5;
+    color: white;
+    padding: 12px 8px;
+    text-align: left;
+    border: 1px solid #e0e0e0;
+    font-weight: bold;
+}
+
+.este_td2_cotizacion {
+    background-color: #f8f9fa;
+    padding: 10px 8px;
+    text-align: left;
+    border: 1px solid #e0e0e0;
+    font-weight: bold;
+}
+
+.este_td_cotizacion {
+    padding: 10px 8px;
+    text-align: left;
+    border: 1px solid #e0e0e0;
+    background-color: white;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+@media screen and (max-width: 768px) {
+    .esta_tabla_cotizacion {
+        font-size: 13px;
+    }
+
+    .este_th_cotizacion,
+    .este_td_cotizacion,
+    .este_td2_cotizacion {
+        padding: 8px 6px;
+    }
+
+    .delete-btn {
+        padding: 4px 8px;
+    }
+}
